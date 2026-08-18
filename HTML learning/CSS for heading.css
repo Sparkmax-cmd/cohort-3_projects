@@ -1,0 +1,20 @@
+h1{
+    text-align: center;
+    text-transform: capitalize;
+}
+*{
+    font-family: times new roman;
+}
+#inner{
+    font-size:10px;
+}
+#outer{
+    font-size:25px;
+}
+div{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    border-radius: 50%;
+    
+}
